@@ -47,7 +47,7 @@ Si FFmpeg est déjà installé sur votre système, il est utilisé en priorité.
 
 - **Lzip** utilise l'algorithme LZMA (module `lzma` de Python), pas le format `.lz` exact.
 - **VP8** : compression image avec perte via WebP, qui est basé sur VP8.
-- **DjVu simplifié** : algorithme écrit dans `app.py` (numpy + LZMA), inspiré du principe
+- **DjVu** : algorithme écrit dans `app.py` (numpy + LZMA), inspiré du principe
   des couches de DjVu (fond réduit + masque + détails). Ce n'est **pas** le format `.djvu` officiel.
 - **DTS** est un encodeur expérimental de FFmpeg. Il ne descend pas sous 320 kb/s en stéréo :
   avec un audio déjà léger (MP3 par exemple), le fichier peut être plus gros que l'original.
