@@ -1,5 +1,7 @@
 # Compression Studio
 
+![Aperçu de Compression Studio](apercu.png)
+
 Application web pour **comparer des techniques de compression** sur du texte, des images et de l'audio.
 Tout le code (serveur et interface) est dans un seul fichier : `app.py`.
 
