@@ -61,4 +61,5 @@ HTML/CSS/JavaScript.
 
 ## Licence
 
-À compléter (par exemple MIT).
+Tous droits réservés.
+
