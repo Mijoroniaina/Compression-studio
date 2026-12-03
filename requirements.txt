@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+numpy
+pillow>=11.3
+pillow-avif-plugin
+scikit-image
+zstandard
+imageio-ffmpeg
